@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Fixed: align the Audio test dependency with the Turian host.
+
 ## [1.2.0]
 
 - Added: the output device is released while the application is in the background.
