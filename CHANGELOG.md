@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Fixed: match the host Roslyn version in baked Audio packages.
+
 - Fixed: align the Audio test dependency with the Turian host.
 
 ## [1.2.0]
