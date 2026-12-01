@@ -3,6 +3,6 @@ on: {push: {branches: [main]}, pull_request: {}}
 permissions: {contents: read}
 jobs:
   verify:
-    uses: MASS4ORG/brick-workflows/.github/workflows/verify.yml@v1
+    uses: MASS4ORG/brick-workflows/.github/workflows/verify.yml@v2
     with:
       source-tests: Brick~/Tests/Turian.Audio.Tests/Turian.Audio.Tests.csproj

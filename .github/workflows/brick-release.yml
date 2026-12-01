@@ -6,7 +6,7 @@ on:
 permissions: {contents: read}
 jobs:
   release:
-    uses: MASS4ORG/brick-workflows/.github/workflows/release.yml@v1
+    uses: MASS4ORG/brick-workflows/.github/workflows/release.yml@v2
     with:
       source-tests: Brick~/Tests/Turian.Audio.Tests/Turian.Audio.Tests.csproj
     secrets:
