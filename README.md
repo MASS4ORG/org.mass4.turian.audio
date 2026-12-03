@@ -2,6 +2,11 @@
 
 Source package: `org.mass4.turian.audio`.
 
+## Screenshots
+
+![Audio Mixer panel in Studio during Play: buses, faders, mute, solo and peak/RMS meters](Brick~/Presentation/screenshot-1.png)
+![Mixer asset in the inspector: buses with volume and effect chains](Brick~/Presentation/screenshot-2.png)
+
 This optional package owns event routing, resident and streamed voices, spatial panning, a bus mixer and silent server operation. Install a device/codec backend such as `org.mass4.turian.audio.miniaudio` for audible client output. Core and renderers do not reference audio or a GUI library.
 
 Create an **Audio → Audio Mixer** asset and select it in Audio Settings. Buses start with Master, Music, SFX, Voice and UI; add named child buses and assign each `AudioEvent.Bus` to a routing name. Names are case-sensitive. The first bus must be the parentless Master; every other bus must reach it without cycles. Sessions compile a private copy before starting playback, so edit assets before starting Play.

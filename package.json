@@ -8,6 +8,13 @@
   "scopes": ["project", "studio"],
   "categories": ["turian:audio"],
   "keywords": ["audio", "mixer", "sound", "dsp"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Audio: Event-based audio with buses and effects" },
+      { "path": "screenshot-1.png", "caption": "Audio Mixer panel in Studio during Play: buses, faders, mute, solo and peak/RMS meters" },
+      { "path": "screenshot-2.png", "caption": "Mixer asset in the inspector: buses with volume and effect chains" }
+    ]
+  },
   "nuget": {
     "Microsoft.CodeAnalysis.CSharp": "5.12.0"
   },
