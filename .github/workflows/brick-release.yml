@@ -10,5 +10,4 @@ jobs:
     with:
       source-tests: Brick~/Tests/Turian.Audio.Tests/Turian.Audio.Tests.csproj
     secrets:
-      BRICKS_SIGNING_KEY: ${{ secrets.BRICKS_SIGNING_KEY }}
       BRICKS_STORE_ACCESS_TOKEN: ${{ secrets.BRICKS_STORE_ACCESS_TOKEN }}
